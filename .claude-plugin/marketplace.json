@@ -1,0 +1,29 @@
+{
+  "name": "marketplace",
+  "id": "marketplace",
+  "owner": {
+    "name": "hiro.guo"
+  },
+  "metadata": {
+    "description": "go code reviewer",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "go-cr",
+      "source": "./",
+      "description": "Evaluate Go code quality across four dimensions with detailed analysis, concrete improvement suggestions, and refactored examples.",
+      "version": "1.0.0",
+      "author": {
+        "name": "hiro.guo"
+      },
+      "keywords": [
+        "go-cr",
+        "evaluate",
+        "review",
+        "code review"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

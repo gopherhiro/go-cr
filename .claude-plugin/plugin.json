@@ -1,0 +1,16 @@
+{
+  "name": "go-cr",
+  "description": "Evaluate Go code quality across four dimensions with detailed analysis, concrete improvement suggestions, and refactored examples.",
+  "version": "1.0.0",
+  "author": {
+    "name": "hiro.guo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "go-cr",
+    "evaluate",
+    "review",
+    "code review"
+  ],
+  "skills": ["./skills/go-cr"]
+}
